@@ -1,0 +1,55 @@
+{
+  "name": "zoomcab",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+<<<<<<< HEAD
+    "dev": "vite --host",
+=======
+    "dev": "vite",
+>>>>>>> bad14c5255834fc328e7762b45e5660193a8efbf
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@splinetool/react-spline": "^4.1.0",
+    "@splinetool/runtime": "^1.12.58",
+    "@tailwindcss/vite": "^4.1.18",
+    "axios": "^1.13.5",
+    "chrome-launcher": "^1.2.1",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.34.0",
+    "leaflet": "^1.9.4",
+    "leaflet-routing-machine": "^3.2.12",
+    "lucide-react": "^0.563.0",
+    "puppeteer-core": "^24.37.5",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-leaflet": "^5.0.0",
+    "react-markdown": "^10.1.0",
+    "react-router-dom": "^7.13.0",
+    "socket.io-client": "^4.8.3",
+    "styled-components": "^6.3.11",
+    "tailwind-merge": "^3.5.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "autoprefixer": "^10.4.24",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.18",
+    "vite": "^7.3.1"
+  }
+<<<<<<< HEAD
+}
+=======
+}
+>>>>>>> bad14c5255834fc328e7762b45e5660193a8efbf
